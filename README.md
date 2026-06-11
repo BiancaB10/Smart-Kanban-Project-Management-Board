@@ -32,13 +32,13 @@ A modern task management application built using **React, Vite and JavaScript**.
 Clone the repository:
 
 ```bash
-git clone https://github.com/BiancaB10/YOUR-REPOSITORY-NAME.git
+git clone https://github.com/BiancaB10/Smart-Kanban-Project-Management-Board.git
 ```
 
 Navigate to the project folder:
 
 ```bash
-cd YOUR-REPOSITORY-NAME
+cd Smart-Kanban-Project-Management-Board
 ```
 
 Install dependencies:
